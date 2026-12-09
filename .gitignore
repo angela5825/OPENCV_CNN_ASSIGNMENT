@@ -1,0 +1,18 @@
+# 개인 얼굴 사진 (개인정보)
+FC/CAP/face_dataset/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# macOS 시스템 파일
+.DS_Store
+
+# IDE 설정 (PyCharm)
+.idea/
+
+venv/
+.venv/
+
+
+# 웹캠 실행 중 생성되는 임시 파일이 있다면 여기에 추가
